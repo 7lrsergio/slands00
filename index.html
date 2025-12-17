@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Load our main script without blocking HTML parsing -->
+  <script src="script.js" defer></script>
+  <!-- Load the Lordicon library once with defer to prevent blocking -->
+  <script src="https://cdn.lordicon.com/lordicon.js" defer></script>
+</head>
+<body>
+
+
+  <nav class="siteNav">
+    <a href="#top" class="brand">SLANDS</a>
+  
+    <!-- Mobile toggle -->
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      ☰
+    </button>
+  
+    <!-- Desktop links -->
+    <div class="links">
+      <a href="#portfolio">00 Portfolio</a>
+      <a href="#services">01 Services</a>
+      <a href="#aboutUs">02 About Us</a>
+      <a href="#contact">03 Contact</a>
+      <a href="fqa.html">04 FAQ</a>
+    </div>
+  </nav>
+  
+  <!-- Mobile fullscreen menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button class="mobile-close" aria-label="Close menu">✕</button>
+  
+    <a href="#portfolio">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#aboutUs">About Us</a>
+    <a href="#contact">Contact</a>
+    <a href="fqa.html">FAQ</a>
+  </div>
+  
+  
+  <!-- Mobile fullscreen menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" aria-label="Close menu">✕</button>
+  
+    <a href="#portfolio">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#aboutUs">About Us</a>
+    <a href="#contact">Contact</a>
+    <a href="fqa.html">FAQ</a>
+  </div>
+  
+  
+  
+  
+
+  <!-- Your content goes here -->
+  <section class="titleSection">
+      <div class="background1 shadow">
+        
+<img src="img/slands.png" class="title">
+
+ 
+    <div class="smallContainer1">
+        <button class="callToAction">Book a FREE Demo</button>
+        <button class="callToAction"><a href="#aboutUs" style="color: black;">More About Us</a></button>
+    </div>
+  </div>
+
+
+    
+
+  <div class="custom-shape-divider-bottom-1754359324">
+    <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+    </svg>
+</div>
+  </section>
+
+
+
+
+  <section class="mission" id="mission">
+    <div class="missionText">
+      <h1 class="missionTitle texts">
+        <span>Mission</span>
+      </h1>
+  
+      <p class="missionCopy texts">
+        <span>
+          We help local businesses in Northwest Arkansas scale, automate and
+          simplify their operations with simple, reliable and personalized software
+        </span>
+      </p>
+    </div>
+  </section>
+  
+
+  <div class="spacer layer1"></div>
+
+
+  <section class="portfolioSection">
+      <h1 class="portfolioTitle"  id="portfolio">Websites + Software Examples</h1>
+      
+      <div class="carousel-container">
+          <!-- Carousel Controls -->
+          <button class="carousel-nav prev" aria-label="Previous" data-testid="carousel-prev-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+          </button>
+          <button class="carousel-nav next" aria-label="Next" data-testid="carousel-next-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+          </button>
+
+          <div class="portfolio-carousel" data-testid="portfolio-carousel">
+              <!-- Portfolio Card 1 -->
+              <div class="portfolioCard active" data-index="0" data-testid="portfolio-card-0">
+                  <div class="video-container" data-testid="video-container-0">
+                      <video class="portfolioVid" src="img/example.mp4" loop muted preload="none" loading="lazy" data-testid="portfolio-video-0"></video>
+                      <!-- <div class="video-overlay">
+                          <span class="hover-hint">Hover to play</span>
+                      </div> -->
+                  </div>
+                  <div class="card-footer">
+                      <h2 class="card-title">Personal Portfolio Website</h2>
+                      <button class="learn-more-btn" data-testid="learn-more-btn-0">Learn More</button>
+                  </div>
+                  <div class="pTextContainer" data-testid="text-container-0">
+                      <h3 class="pDescription">We <span class="highlight ">design and build interactive websites</span> that combine clean 
+                          visuals with smooth navigation. This portfolio is an example of what we can deliver: 
+                          <span class="highlight ">engaging layouts, responsive design, and built-in guidance</span> that makes exploring simple and intuitive.</h3>
+                     
+                      <button class="close-details-btn" data-testid="close-details-btn-0">Close</button>
+                  </div>
+              </div>
+
+              <!-- Portfolio Card 2 -->
+              <div class="portfolioCard" data-index="1" data-testid="portfolio-card-1">
+                  <div class="video-container" data-testid="video-container-1">
+                      <video class="portfolioVid" src="img/example2.mp4" loop muted preload="none" loading="lazy" data-testid="portfolio-video-1"></video>
+                      <!-- <div class="video-overlay">
+                          <span class="hover-hint">Hover to play</span>
+                      </div> -->
+                  </div>
+                  <div class="card-footer">
+                      <h2 class="card-title">Demolition Business Website</h2>
+                      <button class="learn-more-btn" data-testid="learn-more-btn-1">Learn More</button>
+                  </div>
+                  <div class="pTextContainer" data-testid="text-container-1">
+                      <h3 class="pDescription">We design and deliver business websites that <span class="highlight ">
+                          showcase services clearly,
+                          build trust with customers, and make it easy for people to reach you
+                      </span>. This demolition site demonstrates 
+                          how we combine <span class="highlight ">clean layouts, service breakdowns, and strong visuals</span> to highlight a company's work.</h3>
+                     
+                      <button class="close-details-btn" data-testid="close-details-btn-1">Close</button>
+                  </div>
+              </div>
+
+              <!-- Portfolio Card 3 -->
+              <div class="portfolioCard" data-index="2" data-testid="portfolio-card-2">
+                  <div class="video-container" data-testid="video-container-2">
+                      <video class="portfolioVid" src="img/example3.mp4" loop muted preload="none" loading="lazy" data-testid="portfolio-video-2"></video>
+                      <!-- <div class="video-overlay">
+                          <span class="hover-hint">Hover to play</span>
+                      </div> -->
+                  </div>
+                  <div class="card-footer">
+                      <h2 class="card-title">BOSS — Business Opportunity Software Search</h2>
+                      <button class="learn-more-btn" data-testid="learn-more-btn-2">Learn More</button>
+                  </div>
+                  <div class="pTextContainer" data-testid="text-container-2">
+                      <h3 class="pDescription">
+                          Software that <span class="highlight ">searches</span> and filters <span class="highlight ">recently sold homes to filter</span> properties <span class="highlight ">most likely to need remodeling</span>. 
+                          It helps local service businesses (e.g., roofing) target high-intent leads right after a purchase.
+                      </h3>
+                      <h3 class="pDescription"><span class="bold">Goal:</span> Demonstrate the type of work we can deliver that can add real value to local businesses.</h3>
+                  
+                  
+                      <button class="close-details-btn" data-testid="close-details-btn-2">Close</button>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Carousel Indicators -->
+          <div class="carousel-indicators" data-testid="carousel-indicators">
+              <button class="indicator active" data-index="0" aria-label="Go to slide 1" data-testid="indicator-0"></button>
+              <button class="indicator" data-index="1" aria-label="Go to slide 2" data-testid="indicator-1"></button>
+              <button class="indicator" data-index="2" aria-label="Go to slide 3" data-testid="indicator-2"></button>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="progress-bar" data-testid="progress-bar">
+              <div class="progress-fill" data-testid="progress-fill"></div>
+          </div>
+      </div>
+  </section>
+
+<div class="spacer3 layer4"></div>
+
+
+<div class="spacer2 layer2"></div>
+
+<section class="aboutUs">
+  <div class="aboutUsText">
+    <h1 class="aTitle texts" id="aboutUs"><span>About Us</span></h1>
+
+    <p class="aCopy texts">
+      <span>
+        We are a group of students from the University of Arkansas teaming up to create
+        software tools to help local businesses scale their production and at the same time
+        help our work opportunities by creating real projects that solve real problems for
+        real people and bring value to the table. The money we make from these is to help
+        ourselves through college.
+      </span>
+    </p>
+  </div>
+</section>
+
+
+  <div class="spacer2 layer3">
+  </div>
+
+
+<!-- Modal -->
+<div class="services-section__modal" id="services-modal">
+  <div class="services-section__modal-overlay"></div>
+  <div class="services-section__modal-content">
+      <button class="services-section__modal-close" id="modal-close">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+      </button>
+      
+      <!-- Modal content will be dynamically inserted here -->
+      <div id="modal-body"></div>
+  </div>
+</div>
+<section class="services">
+
+  <ol class="servicesList">
+    <h1 class="servicesTitle">How Our Personalization Works</h1>
+    <li class="servicesItem">We <span class="highlight ">Learn Your Business</span> – You tell us your <span class="highlight ">industry, audience, and goals</span>.</li>
+    <li class="servicesItem"><span class="highlight ">Adapt the Tools</span> – We adapt/recommend features from our platform to <span class="highlight ">fit your workflow.</span></li>
+    <li class="servicesItem">We <span class="highlight ">Brand It</span> for You – <span class="highlight ">Your logo, your colors, your content.</span></li>
+  </ol>
+
+    <div class="services-section__container">
+    <!-- Header -->
+
+    
+    <div class="services-section__header">
+        <span class="services-section__badge">Services & Solutions</span>
+        <h2 class="services-section__title">SaaS & AI Solutions</h2>
+        <p class="services-section__subtitle">Choose the perfect solution for your business needs</p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="services-section__grid" id="services">
+        <!-- Tier 1 -->
+        <div class="services-section__card" data-service="1">
+            <div class="services-section__card-overlay"></div>
+            <div class="services-section__card-content">
+                
+              <div class="titleContainer">
+                <div class="servicesSmallContainer">
+                  <h2>Launch</h2>
+                  <h3>Package</h3>
+                  <span class="services-section__tier-badge">Tier 1</span>
+                </div>
+                <div class="services-section__icon">
+                  
+                  <lord-icon
+                      src="https://cdn.lordicon.com/mpfzuwxe.json"
+                      trigger="hover"
+                      colors="primary:#e83a30,secondary:#e76f51"
+                      style="width:100px;height:100px;transform: translate(7px,10px);">
+                  </lord-icon>
+                  </div>
+              </div>
+                
+                <h3 class="services-section__card-title">Basic Website</h3>
+                <p class="services-section__price">$1,000 - $1,500</p>
+                <p class="services-section__tagline">Professional Digital Storefront</p>
+            </div>
+        </div>
+
+        <!-- Tier 2 -->
+        <div class="services-section__card" data-service="2">
+            <div class="services-section__card-overlay"></div>
+            <div class="services-section__card-content">
+              <div class="titleContainer">
+                  <div class="servicesSmallContainer">
+                    <h2>Bost</h2>
+                    <h3>Package</h3>
+                    <span class="services-section__tier-badge">Tier 2</span>
+                  </div>
+                  <div class="services-section__icon">
+                      
+                      <lord-icon
+                          src="https://cdn.lordicon.com/mjwccpnv.json"
+                          trigger="hover"
+                        colors="primary:#e83a30,secondary:#e76f51"
+                        style="width:110px;height:110px;transform: translateX(10px);">
+                    </lord-icon>
+                    </div>
+                </div>
+                <h3 class="services-section__card-title">Advanced Website + Maintenance</h3>
+                <p class="services-section__price">$2,000 setup + $100-250/mo</p>
+                <p class="services-section__tagline">Professional + Ongoing Protection</p>
+
+            </div>
+        </div>
+
+<!-- Tier 4 -->
+<div class="services-section__card" data-service="4">
+<div class="services-section__card-overlay"></div>
+<div class="services-section__card-content">
+<div class="titleContainer">
+    <div class="servicesSmallContainer">
+      <h2>Scale</h2>
+      <h3>Package</h3>
+      <span class="services-section__tier-badge">Tier 4</span>
+    </div>
+    <div class="services-section__icon">
+      
+      <lord-icon
+          src="https://cdn.lordicon.com/gztcjayb.json"
+          trigger="hover"
+          colors="primary:#e83a30,secondary:#e76f51"
+          style="width:100px;height:100px;transform: translate(10px,16px);">
+      </lord-icon>
+      </div>
+  </div>
+  <h3 class="services-section__card-title">AI Assistant / Chatbot</h3>
+  <p class="services-section__price">$2,000 - $5,000 + monthly</p>
+  <p class="services-section__tagline">Your Virtual Employee</p>
+
+</div>
+</div>
+
+
+
+</section>
+
+<section class="developers"></section>
+
+
+
+<!-- Closing body tag; scripts are now loaded once in the head -->
+</body>
+</html>
