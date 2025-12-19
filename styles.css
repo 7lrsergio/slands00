@@ -2092,7 +2092,7 @@ display: grid;
 }
 
 
-@media (min-width: 1024px) {
+@media (max-width: 1024px) {
   .services-section__grid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -2358,3 +2358,4 @@ height: 100%;
     font-weight: 500;
   }
 }
+
