@@ -290,6 +290,7 @@ section, [id] { scroll-margin-top: 80px; }
   place-items: center;
   gap: 1rem;
   color: #fff;
+  overflow: hidden;
   background: linear-gradient(
     #f4e8c1,
     #FFEFD3,
@@ -1205,6 +1206,7 @@ section, [id] { scroll-margin-top: 80px; }
   align-items: center;
   justify-content: center;
   padding: 1rem;
+  width: 90%;
 }
 
 .services-section__modal.active {
@@ -2096,236 +2098,263 @@ display: grid;
   }
 }
 
+.spacer3{
+  width: 95.4%;
+  aspect-ratio: 900/1400;
+}
 
-@media (max-width: 768px) {
+/* missionsec */
+.missionText{
+  transform: translateY(-5rem);
+  max-width: 85%;
+}
+.missionText h1{
+  font-size: 5rem;
+}
+.missionText p{
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 2.8rem;
+}
 
-  body{
-    max-width: 100%;
+.mission{
+  height: 60vh;
+}
 
-  }
-  .services-section__features {
-    grid-template-columns: repeat(2, 1fr);
-  }
+/* Mobile view */
+.siteNav .links {
+  display: none;
+  flex-direction: column;
+  gap: 1rem;
+}
+.siteNav .links.open {
+  display: flex;
+}
 
-  .spacer3{
-    width: 90.5%;
-    aspect-ratio: 900/1400;
-  }
+.mobile-menu{
+  font-size: 1.5;
+  width: 100%;
+}
 
-  /* missionsec */
-  .missionText{
-    transform: translateY(-5rem);
-    max-width: 85%;
-  }
-  .missionText h1{
-    font-size: 5rem;
-  }
-  .missionText p{
-    font-size: 2.5rem;
-    font-weight: 800;
-    line-height: 2.8rem;
-  }
+.mobile-close {
+  position: absolute;
+  top: 1.5rem;
+  right: 3rem;
+}
+.links {
+  display: none;
+  flex-direction: column;
+  gap: 1rem;
+}
 
-  .mission{
-    height: 70vh;
-  }
+.links.open {
+  display: flex;
+}
 
-  /* Mobile view */
-  .siteNav .links {
-    display: none;
-    flex-direction: column;
-    gap: 1rem;
-  }
-  .siteNav .links.open {
-    display: flex;
-  }
+.callToAction{
+  width:8rem;
+  font-size: 0.9rem;
+  transform: translateY(-5rem);
+}
 
-  .mobile-menu{
-    font-size: 1.5;
-    width: 90%;
-  }
+.callToAction:hover {
+  transform: translateY(-5rem);
 
-  .mobile-close {
-    position: absolute;
-    top: 1.5rem;
-    right: 3rem;
-  }
-  .links {
-    display: none;
-    flex-direction: column;
-    gap: 1rem;
-  }
+}
 
-  .links.open {
-    display: flex;
-  }
+.title{
+  max-height: 50rem;
+  width: 25rem;
+}
+/* missionsec^^^^ 
+==============
+===============*/
 
-  .callToAction{
-    width:8rem;
-    font-size: 0.9rem;
-    transform: translateY(-5rem);
-  }
-
-  .callToAction:hover {
-    transform: translateY(-5rem);
-
-  }
-
-  .title{
-    max-height: 50rem;
-    width: 25rem;
-  }
-  /* missionsec^^^^ 
-  ==============
-  ===============*/
-
-  /* Portfolio */
-  .portfolioSection{
-    max-width: 55vh;
-  }
+/* Portfolio */
+.portfolioSection{
+  max-width: 55vh;
+}
 
 
 .portfolioSection{
-  width: 80%;
+width: 80%;
 }
 
-  .portfolioCard{
-    min-height: 17rem;
-  }
+.portfolioCard{
+  min-height: 17rem;
+}
 
 
-  /* nav arrow============= */
+/* nav arrow============= */
 .carousel-nav.prev {
-  left: -20px;
+left: -20px;
 }
 
 .carousel-nav.next {
-  right: -20px;
+right: -20px;
 
 }
 
 .carousel-nav {
-  top: 200px;
-  width: 39px;
-  height: 39px;
-  background: #002138;
-  color: #ffffff;
+top: 200px;
+width: 39px;
+height: 39px;
+background: #002138;
+color: #ffffff;
 }
 .progress-bar{
-  width: 70%;
-  justify-self: center;
+width: 70%;
+justify-self: center;
 }
-  
+
 .video-container{
-  height: 100%;
+height: 100%;
 }
 
-  .portfolioTitle{
-    margin-bottom: 1rem;
-    padding-top: 2rem;
-    font-size: 1.9rem;
-  }
+.portfolioTitle{
+  margin-bottom: 1rem;
+  padding-top: 2rem;
+  font-size: 1.9rem;
+}
 
 
-  .learn-more-btn{
-    min-width: 0.8rem;
-    font-size: 0.6rem;
-  }
+.learn-more-btn{
+  min-width: 0.8rem;
+  font-size: 0.6rem;
+}
 
-  .close-details-btn{
-    min-width: 1rem;
-    font-size: 0.7rem;
-    margin-top: 0px;
-  }
-
-  
-  .carousel-container {
-    position: relative;
-    width: 100%;
-    margin: 0 auto;
-  
-  }
-
-  .card-title {
-    font-size: .8rem;
-    min-width: 1rem;
-  }
-  .card-footer{
-    height: 1.5rem;
-  }
-  
-  .pDescription {
-    font-size: 0.8rem;
-    line-height: 1.6;
-  }
-
-   /* portfolio^^^^ 
-  ==============
-  ===============*/
+.close-details-btn{
+  min-width: 1rem;
+  font-size: 0.7rem;
+  margin-top: 0px;
+}
 
 
+.carousel-container {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
 
-  /* ABoutus */
-  .aboutUsText h1{
-    font-size: 4rem;
-  }
-  .aboutUsText p{
-    font-size: 2rem;
-  }
-  .aTitle{
-    padding-bottom: 1rem;
-   margin-top: 5rem;
-  }
+}
 
-  .aboutUs{
-    height: 75vh;
-  }
-  /* aboutUs^^^^ 
-  ==============
-  ===============*/
+.card-title {
+  font-size: .8rem;
+  min-width: 1rem;
+}
+.card-footer{
+  height: 1.5rem;
+}
 
-  .services{
-    height: 250vh;
-  }
+.pDescription {
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
 
-  .servicesList{
-    text-align: center;
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-    color: #fdffc6;
-  }
+ /* portfolio^^^^ 
+==============
+===============*/
 
 
-/* 
-@media (min-width: 1024px) {
-  .services-section__grid {
-    grid-template-columns: repeat(4, 1fr);
-  }
 
-  .services{
-    height: 180vh;
-  }
+/* ABoutus */
+.aboutUsText h1{
+  font-size: 4rem;
+}
+.aboutUsText p{
+  font-size: 2rem;
+}
+.aTitle{
+  padding-bottom: 1rem;
+ margin-top: 5rem;
+}
 
-  .portfolioSection{
-    max-width: 80vh;
-  }
+.aboutUs{
+  height: 75vh;
+}
+/* aboutUs^^^^ 
+==============
+===============*/
 
-  .services-section__container{
-    transform: translateY(-20rem);
-    padding-top: 5rem;
-  }
-} */
+.services{
+  height: 250vh;
+}
+
+.servicesList{
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #fdffc6;
+}
+
+.services-section__modal {
+  width:4rem;
+}
+
+.servicesTitle{
+  font-style: 2.7rem;
+  font-weight: 700;
 }
 
 @media (max-width: 768px) {
- 
-
-  .links.show {
-    display: flex;
+  .spacer3{
+    width: 89.3%;
+    aspect-ratio: 900/1000;
   }
 
-  .links a {
-    padding: 0.5rem 0;
-    text-align: right;
+  .missionTitle {
+    margin-top: 1rem;
+    padding-top: 7rem;
+    padding-bottom: 2rem;
+  }
+
+  .missionText h1{
+    font-size: 3.5rem;
+    font-weight: 500;
+  }
+  
+  .missionText p{
+    font-size: 2rem;
+    font-weight: 300;
+    line-height: 3.2rem;
+  }
+  
+  .mission{
+    height: 63vh;
+  }
+
+  .portfolioTitle{
+    font-weight: 300;
+  }
+
+
+  /* ABOUT US ++++++++++++++++++++++++++++++++
+  +========================================= */
+
+  .aboutUsText h1 {
+    font-size: 3.2rem;
+    font-weight: 500;
+  }
+
+
+
+  .aboutUsText p{
+    font-size: 1.5rem;
+    font-weight: 200;
+    line-height: 2.5rem;
+  }
+  .aboutUs{
+    height: 80vh;
+  }
+
+  
+
+
+
+
+  /*services++++++++++++++++++++++++++++++++
+  +========================================= */
+  .servicesTitle, .services-section__title{
+    font-size: 3rem;
+    font-weight: 500;
   }
 }
