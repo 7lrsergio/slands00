@@ -1063,16 +1063,7 @@ section, [id] { scroll-margin-top: 80px; }
 
 
 
-/* Cards */
-.services-section__card {
-  position: relative;
-  background: var(--ss-card);
-  border: 2px solid var(--ss-border);
-  border-radius: var(--ss-radius);
-  overflow: hidden;
-  cursor: pointer;
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-}
+
 
 .servicesSmallContainer h2 {
   margin: 1rem 0 0 0;
@@ -1617,6 +1608,7 @@ services-section__cta-btn:hover {
   width: 95%;
 justify-self: center;
 display: grid;
+justify-items: center;
 }
 
 
@@ -1630,6 +1622,7 @@ display: grid;
   overflow: hidden;
   cursor: pointer;
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
 }
 
 .servicesSmallContainer h2{
@@ -2126,7 +2119,7 @@ display: grid;
 }
 
 .mission{
-  height: 60vh;
+  height: 70vh;
 }
 
 /* Mobile view */
@@ -2227,8 +2220,8 @@ height: 100%;
 
 
 .learn-more-btn{
-  min-width: 0.8rem;
-  font-size: 0.6rem;
+  min-width: 0.4rem;
+  font-size: 0.5rem;
 }
 
 .close-details-btn{
@@ -2277,7 +2270,7 @@ height: 100%;
 }
 
 .aboutUs{
-  height: 75vh;
+  height: 83vh;
 }
 /* aboutUs^^^^ 
 ==============
@@ -2295,7 +2288,7 @@ height: 100%;
 }
 
 .services-section__modal {
-  width:4rem;
+  width:100%S;
 }
 
 .servicesTitle{
@@ -2309,6 +2302,18 @@ height: 100%;
     width: 93.3%;
     aspect-ratio: 900/1000;
   }
+
+  .services-section__card {
+    width: 25rem;
+  }
+  .services-section__grid {
+    grid-template-columns: 1fr;
+    
+  }
+
+  .titleSection{
+    overflow: hidden;
+  }
 }
 
 @media (max-width: 440px) {
@@ -2317,6 +2322,10 @@ height: 100%;
     grid-template-columns: 1fr;
   }
 
+
+  .services-section__card {
+    max-width: 30rem;
+  }
 
   .spacer3{
     width: 89.3%;
